@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>电视盒子应用库 - 精选 Android TV 电视盒子应用下载</title>
+<meta name="description" content="精选 Android TV 电视盒子应用，涵盖影视、电视直播、K歌、工具、教育、运动等类型，支持分类索引、关键词搜索、版本与兼容性标注，全部直链下载。">
+<meta name="keywords" content="电视盒子应用,TV盒子软件,智能电视软件下载,电视直播应用,影视APP,TVBox,家庭影音">
+<meta name="author" content="电视盒子应用库">
+<meta name="theme-color" content="#4a6bff">
+<link rel="canonical" href="https://shiyue9944.cc.cd/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="电视盒子应用库 - 精选 Android TV 电视盒子应用下载">
+<meta property="og:description" content="精选 Android TV 电视盒子应用，涵盖影视、直播、K歌、工具等类型，支持分类索引与关键词搜索。">
+<meta property="og:url" content="https://shiyue9944.cc.cd/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234a6bff'/><text y='72' x='50' font-size='58' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>TV</text></svg>">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./">
+      <span class="brand-logo">TV</span>
+      <span class="brand-text">
+        <strong id="site-name">电视盒子应用库</strong>
+        <small id="site-tagline">精选 Android TV / 电视盒子应用</small>
+      </span>
+    </a>
+
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="search" type="search" placeholder="搜索应用、分类或关键词…" autocomplete="off" aria-label="搜索应用">
+      <kbd>/</kbd>
+    </div>
+
+    <a class="header-link" href="#about">关于本站</a>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>电视盒子，装这些就够了</h1>
+    <p>精选 Android TV、电视盒子与投影仪上真正用得上的应用，按分类整理，标注版本、体积与适配设备，点开即可查看详情与下载。</p>
+    <div class="stats">
+      <span><b id="stat-apps">—</b> 款应用</span>
+      <i></i>
+      <span><b id="stat-cats">—</b> 个分类</span>
+      <i></i>
+      <span>更新于 <b id="stat-updated">—</b></span>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <nav class="tabs" id="tabs" aria-label="应用分类"></nav>
+    <select id="sort" class="sort" aria-label="排序方式">
+      <option value="default">默认排序</option>
+      <option value="updated">最近更新</option>
+      <option value="name">按名称</option>
+    </select>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>没有找到匹配的应用，换个关键词试试。</p>
+</main>
+
+<footer class="site-footer" id="about">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <strong>电视盒子应用库</strong>
+        <p>本站只做应用索引与信息整理，不存储、不制作、不修改任何安装包内容，所有下载仅个人备份收藏。</p>
+      </div>
+      <div>
+        <strong>免责声明</strong>
+        <p>请于下载后 24 小时内删除，支持正版。应用使用过程中产生的任何问题与本网站无关。</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> 电视盒子应用库 · 本站无广告、无弹窗、不收集任何个人信息</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="m-name">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <div class="modal-head">
+      <div class="app-icon large" id="m-icon"></div>
+      <div class="modal-head-text">
+        <div class="row">
+          <h2 id="m-name"></h2>
+          <span class="chip" id="m-cat"></span>
+        </div>
+        <div class="modal-tags" id="m-tags"></div>
+      </div>
+    </div>
+
+    <dl class="specs" id="m-specs">
+      <div><dt>版本</dt><dd id="m-version"></dd></div>
+      <div><dt>体积</dt><dd id="m-size"></dd></div>
+      <div><dt>更新</dt><dd id="m-updated"></dd></div>
+      <div><dt>适用</dt><dd id="m-android"></dd></div>
+    </dl>
+
+    <p class="modal-desc" id="m-desc"></p>
+
+    <div class="modal-actions" id="m-actions"></div>
+    <p class="modal-hint" id="m-hint"></p>
+  </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
