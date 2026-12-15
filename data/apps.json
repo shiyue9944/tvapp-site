@@ -1,0 +1,382 @@
+{
+  "site": {
+    "name": "电视盒子应用库",
+    "tagline": "精选 Android TV / 电视盒子应用",
+    "domain": "https://shiyue9944.cc.cd"
+  },
+  "categories": [
+    "影视应用",
+    "娱乐应用",
+    "实用工具",
+    "运动健身",
+    "TV桌面",
+    "TV音乐",
+    "4K壁纸"
+  ],
+  "apps": [
+    {
+      "id": "okys",
+      "name": "OK影视",
+      "category": "影视应用",
+      "version": "v5.1.6",
+      "size": "82.8 MB",
+      "updated": "2026-12-15",
+      "android": "Android 7.0+",
+      "compat": [
+        "电视",
+        "手机",
+        "平板"
+      ],
+      "tags": [
+        "空壳",
+        "多源聚合",
+        "支持点播"
+      ],
+      "desc": "TVBox 系空壳播放器里完成度较高的一款，界面清爽，遥控器操作顺手。\n注意：应用本身不含片源，需要在设置里导入接口地址后才能使用。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSk5qe7iQpz",
+        "quark": ""
+      }
+    },
+    {
+      "id": "yingshicang",
+      "name": "影视仓",
+      "category": "影视应用",
+      "version": "v6.2.14",
+      "size": "39.7 MB",
+      "updated": "2026-12-15",
+      "android": "Android 5.0+",
+      "compat": [
+        "电视",
+        "手机",
+        "平板"
+      ],
+      "tags": [
+        "空壳",
+        "内置多仓",
+        "TV 优化"
+      ],
+      "desc": "以“仓”的形式管理多个接口源，切换线路方便，适合一次配好长期使用。\n电视端 UI 做了大字号和焦点态优化，老人机顶盒也能操作。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSk5qe7iQpz",
+        "quark": ""
+      }
+    },
+    {
+      "id": "newbox",
+      "name": "Newbox",
+      "category": "影视应用",
+      "version": "v2.2.4",
+      "size": "38.4 MB",
+      "updated": "2026-12-15",
+      "android": "Android 5.0+",
+      "compat": [
+        "电视",
+        "手机",
+        "平板"
+      ],
+      "tags": [
+        "空壳",
+        "多源聚合",
+        "支持点播"
+      ],
+      "desc": "TV 端基于 taka 版 TVBox 魔改二开，界面更美观。提供优秀的播放内核和资源加载逻辑。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSk5qe7iQpz",
+        "quark": ""
+      }
+    },
+    {
+      "id": "bbll",
+      "name": "BBLL",
+      "category": "娱乐应用",
+      "version": "v1.5.2",
+      "size": "6.6 MB",
+      "updated": "2026-12-15",
+      "android": "Android 5.0+",
+      "compat": [
+        "电视",
+        "平板"
+      ],
+      "tags": [
+        "第三方客户端",
+        "大屏适配"
+      ],
+      "desc": "BBLL 是个学习交流应用，不存在收费内容。部分功能需要 B 站的会员才可以使用，仅需要开网页 / 手机端会员即可使用全部功能。\n大家还是多支持支持叔叔的会员，可以看 1080P 以上的视频。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSjTpjVrocr",
+        "quark": ""
+      }
+    },
+    {
+      "id": "mydv",
+      "name": "MYDV",
+      "category": "娱乐应用",
+      "version": "v2.5.59",
+      "size": "12.5 MB",
+      "updated": "2026-12-15",
+      "android": "Android 9+",
+      "compat": [
+        "电视"
+      ],
+      "tags": [],
+      "desc": "MYDV TV 版是由 AI 技术开发的抖音第三方客户端，专门为电视遥控器操作量身定制的大屏版抖音。它支持刷视频、观看关注的直播和搜索三大功能，通过简单的遥控器操作即可享受大屏刷抖音的乐趣。\n用户可以通过上下键浏览视频，在首页按确定键显示或隐藏视频详情，长按菜单键弹出选项如弹幕开关、分辨率切换、倍速播放和查看主页等，左右键调整视频进度，返回键回到导航栏。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSjTpjVrocr",
+        "quark": ""
+      }
+    },
+    {
+      "id": "hgtv",
+      "name": "HGTV",
+      "category": "娱乐应用",
+      "version": "v1.4.1.9",
+      "size": "3 MB",
+      "updated": "2026-12-15",
+      "android": "Android 9+",
+      "compat": [
+        "电视",
+        "手机",
+        "平板"
+      ],
+      "tags": [],
+      "desc": "短剧客户端：单 APK、Kotlin + ExoPlayer，电视用遥控器、手机平板用触屏，装好联网即可看；不登录也能浏览播放，登录可同步云端收藏、历史与预约，同一局域网还可互联控制、投屏和迁移完整本机数据。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSjTpjVrocr",
+        "quark": ""
+      }
+    },
+    {
+      "id": "tvmanager",
+      "name": "电视管家",
+      "category": "实用工具",
+      "version": "v1.92",
+      "size": "17.8 MB",
+      "updated": "2026-12-15",
+      "android": "Android 5.0+",
+      "compat": [
+        "电视"
+      ],
+      "tags": [],
+      "desc": "应用管家是专为电视平台打造的全能管理工具，提供以下强大功能：\n📲 应用管理：全面管理电视 / 车机设备上的所有应用程序\n🗂️ 文件管理：直观管理电视存储中的各类文件\n⚙️ APK 提取：支持从已安装应用提取安装包文件\n📤 远程安装：便捷传送应用到电视设备一键安装\n☁️ 云端集成：支持直接通过网盘下载安装应用",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
+        "quark": ""
+      }
+    },
+    {
+      "id": "adbhelper",
+      "name": "手机ADB助手",
+      "category": "实用工具",
+      "version": "v1.2.2",
+      "size": "6.9 MB",
+      "updated": "2026-12-15",
+      "android": "Android 9+",
+      "compat": [
+        "手机"
+      ],
+      "tags": [
+        "ADB工具",
+        "ADB助手"
+      ],
+      "desc": "ADB 助手是一款用于安卓设备调试、管理和维护的实用工具，核心能力支持：\n· 无线 ADB 连接与配对\n· 局域网扫描设备，控制应用与文件\n· 终端查看\n· 投屏远控\n· fastboot 刷机",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
+        "quark": ""
+      }
+    },
+    {
+      "id": "btremote",
+      "name": "手机蓝牙遥控器",
+      "category": "实用工具",
+      "version": "v1.6",
+      "size": "3.8 MB",
+      "updated": "2026-12-15",
+      "android": "Android 9+",
+      "compat": [
+        "手机"
+      ],
+      "tags": [
+        "蓝牙",
+        "连接电视"
+      ],
+      "desc": "通过蓝牙连接实现无线控制。包含所有远程控制设备所需的按钮。支持集成鼠标和键盘。由于采用 HID 协议，您的 Android TV 设备无需额外安装应用。现代且响应灵敏的用户界面。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
+        "quark": ""
+      }
+    },
+    {
+      "id": "browsehere",
+      "name": "BrowseHere 浏览器",
+      "category": "实用工具",
+      "version": "v8.05",
+      "size": "14.8 MB",
+      "updated": "2026-12-15",
+      "android": "Android 9+",
+      "compat": [
+        "电视",
+        "手机",
+        "平板"
+      ],
+      "tags": [
+        "浏览器",
+        "广告拦截",
+        "IPTV"
+      ],
+      "desc": "一款专为 Android TV、Google TV、Amazon Fire TV、Android 机顶盒和 Android 设备设计的免费网络浏览器。\nBrowseHere 支持贴合电视的流式视频播放体验、强大的网页广告拦截和 IPTV 播放器，并针对遥控器导航进行了全面优化。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
+        "quark": ""
+      }
+    },
+    {
+      "id": "xiaohe",
+      "name": "小盒精灵",
+      "category": "实用工具",
+      "version": "v1.41",
+      "size": "11.3 MB",
+      "updated": "2026-12-15",
+      "android": "Android 9+",
+      "compat": [
+        "手机",
+        "电视"
+      ],
+      "tags": [
+        "手机遥控",
+        "投屏",
+        "跨屏安装"
+      ],
+      "desc": "小盒精灵是一款手机控制电视软件。平台拥有非常丰富的手机资源，一键激活即可在无屏电视上播放，省去了你繁琐的步骤。在这里，手机上的视频、图片、音乐都可以投屏到电视上，让你轻松享受大屏观影体验。\n你也可以输入想要观看的视频或网址，只需稍等片刻，精彩内容便会迅速呈现在你面前。在这里你可以轻松跨屏安装应用，还可以将购买的文件传输到盒子上。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
+        "quark": ""
+      }
+    },
+    {
+      "id": "keep",
+      "name": "Keep健身",
+      "category": "运动健身",
+      "version": "v3.3",
+      "size": "18.2 MB",
+      "updated": "2026-12-15",
+      "android": "Android 5.0+",
+      "compat": [
+        "电视"
+      ],
+      "tags": [
+        "运动",
+        "健身"
+      ],
+      "desc": "Keep 电视版 App 是专为智能电视而开发的一款非常好用的健身软件。健身计划主要针对不同人群、各种器械和阶段健身目标组合编排，适用于最广泛的健身场景。最大的特色在于互动性：用户无需记动作、记组数，只需跟着健身教练一起做即可，十分方便有效，可以轻松让用户拥有好身材。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkkrmB68td",
+        "quark": ""
+      }
+    },
+    {
+      "id": "aerial",
+      "name": "Aerial 电视桌面",
+      "category": "TV桌面",
+      "version": "v2.29",
+      "size": "3.1 MB",
+      "updated": "2026-12-15",
+      "android": "Android 9+",
+      "compat": [
+        "电视"
+      ],
+      "tags": [
+        "开源",
+        "替换桌面",
+        "开机自启"
+      ],
+      "desc": "开源电视桌面，用来顶掉盒子和电视自带的桌面：开机直接进自己的界面，主页键不再被厂商固件抢走，待机唤醒后自动回桌面。\n小米电视、斐讯 N1、各类安卓盒子都能装。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSk8qsgTG6a",
+        "quark": ""
+      }
+    },
+    {
+      "id": "sumusic",
+      "name": "SU音乐TV",
+      "category": "TV音乐",
+      "version": "v1.1",
+      "size": "2.3 MB",
+      "updated": "2026-12-15",
+      "android": "Android 5.0+",
+      "compat": [
+        "电视"
+      ],
+      "tags": [
+        "音乐"
+      ],
+      "desc": "SU音乐TV 是一款专为智能电视及大屏设备用户们设计的音乐播放软件，它整合了海量正版曲库资源，覆盖流行、经典、民谣、摇滚、电子等多种音乐风格，并通过简洁直观的电视端交互界面呈现。SU音乐TV 支持用户们通过遥控器快速完成歌曲搜索、歌单浏览及播放控制等操作，还提供歌词同步显示、音效均衡器调节以及多设备连接等功能，让客厅瞬间化身为私人 KTV 或音乐厅，带来沉浸式的大屏听歌体验。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSjZpMwtVsr",
+        "quark": ""
+      }
+    },
+    {
+      "id": "zl-musicos",
+      "name": "ZL-Musicos",
+      "category": "TV音乐",
+      "version": "v1.9.25",
+      "size": "12.69 MB",
+      "updated": "2026-12-15",
+      "android": "Android 9+",
+      "compat": [
+        "电视"
+      ],
+      "tags": [
+        "多音源",
+        "遥控适配",
+        "洛雪音乐"
+      ],
+      "desc": "基于洛雪音乐改造，界面适配电视遥控，多音源聚合，支持歌曲搜索、歌单、播放。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSjZpMwtVsr",
+        "quark": ""
+      }
+    },
+    {
+      "id": "douyin-wallpaper-1",
+      "name": "热门抖音壁纸①",
+      "category": "4K壁纸",
+      "size": "134.7 MB",
+      "count": "38 个文件",
+      "type": "文件夹 · 4K",
+      "updated": "2026-12-15",
+      "android": "",
+      "compat": [],
+      "tags": [
+        "抖音",
+        "壁纸"
+      ],
+      "desc": "",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSjTpk4eG2w",
+        "quark": ""
+      }
+    },
+    {
+      "id": "douyin-wallpaper-2",
+      "name": "热门抖音壁纸②",
+      "category": "4K壁纸",
+      "size": "15.3 GB",
+      "count": "304 个文件",
+      "type": "文件夹 · 4K",
+      "updated": "2026-12-15",
+      "android": "",
+      "compat": [],
+      "tags": [
+        "抖音",
+        "壁纸"
+      ],
+      "desc": "",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSjTpk4eG2w",
+        "quark": ""
+      }
+    }
+  ]
+}
