@@ -8,6 +8,7 @@
     "影视应用",
     "娱乐应用",
     "实用工具",
+    "手机实用工具",
     "运动健身",
     "TV桌面",
     "TV音乐",
@@ -165,48 +166,6 @@
       }
     },
     {
-      "id": "adbhelper",
-      "name": "手机ADB助手",
-      "category": "实用工具",
-      "version": "v1.2.2",
-      "size": "6.9 MB",
-      "updated": "2026-12-15",
-      "android": "Android 9+",
-      "compat": [
-        "手机"
-      ],
-      "tags": [
-        "ADB工具",
-        "ADB助手"
-      ],
-      "desc": "ADB 助手是一款用于安卓设备调试、管理和维护的实用工具，核心能力支持：\n· 无线 ADB 连接与配对\n· 局域网扫描设备，控制应用与文件\n· 终端查看\n· 投屏远控\n· fastboot 刷机",
-      "links": {
-        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
-        "quark": ""
-      }
-    },
-    {
-      "id": "btremote",
-      "name": "手机蓝牙遥控器",
-      "category": "实用工具",
-      "version": "v1.6",
-      "size": "3.8 MB",
-      "updated": "2026-12-15",
-      "android": "Android 9+",
-      "compat": [
-        "手机"
-      ],
-      "tags": [
-        "蓝牙",
-        "连接电视"
-      ],
-      "desc": "通过蓝牙连接实现无线控制。包含所有远程控制设备所需的按钮。支持集成鼠标和键盘。由于采用 HID 协议，您的 Android TV 设备无需额外安装应用。现代且响应灵敏的用户界面。",
-      "links": {
-        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
-        "quark": ""
-      }
-    },
-    {
       "id": "browsehere",
       "name": "BrowseHere 浏览器",
       "category": "实用工具",
@@ -276,9 +235,51 @@
       }
     },
     {
+      "id": "adbhelper",
+      "name": "手机ADB助手",
+      "category": "手机实用工具",
+      "version": "v1.2.2",
+      "size": "6.9 MB",
+      "updated": "2026-12-24",
+      "android": "Android 9+",
+      "compat": [
+        "手机"
+      ],
+      "tags": [
+        "ADB工具",
+        "ADB助手"
+      ],
+      "desc": "ADB 助手是一款用于安卓设备调试、管理和维护的实用工具，核心能力支持：\n· 无线 ADB 连接与配对\n· 局域网扫描设备，控制应用与文件\n· 终端查看\n· 投屏远控\n· fastboot 刷机",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSq4N9a3hb5",
+        "quark": ""
+      }
+    },
+    {
+      "id": "btremote",
+      "name": "手机蓝牙遥控器",
+      "category": "手机实用工具",
+      "version": "v1.6",
+      "size": "3.8 MB",
+      "updated": "2026-12-24",
+      "android": "Android 9+",
+      "compat": [
+        "手机"
+      ],
+      "tags": [
+        "蓝牙",
+        "连接电视"
+      ],
+      "desc": "通过蓝牙连接实现无线控制。包含所有远程控制设备所需的按钮。支持集成鼠标和键盘。由于采用 HID 协议，您的 Android TV 设备无需额外安装应用。现代且响应灵敏的用户界面。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSq4N9a3hb5",
+        "quark": ""
+      }
+    },
+    {
       "id": "chunjing-desktop",
-      "name": "纯净桌面助手",
-      "category": "实用工具",
+      "name": "手机纯净桌面助手",
+      "category": "手机实用工具",
       "version": "v0.6.1",
       "size": "27.6 MB",
       "updated": "2026-12-24",
@@ -294,7 +295,7 @@
       ],
       "desc": "用手机连接电视，帮电视去广告、更换桌面以及管理电视应用等。",
       "links": {
-        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSq4N9a3hb5",
         "quark": ""
       }
     },
