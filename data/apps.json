@@ -254,6 +254,51 @@
       }
     },
     {
+      "id": "adbtv",
+      "name": "ADBTV",
+      "category": "实用工具",
+      "version": "v1.12",
+      "size": "5.8 MB",
+      "updated": "2026-12-24",
+      "android": "Android 9+",
+      "compat": [
+        "电视",
+        "投影仪"
+      ],
+      "tags": [
+        "ADB工具",
+        "开发者模式"
+      ],
+      "desc": "帮助投影仪、电视开启开发者模式，并控制 ADB 调试开关。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
+        "quark": ""
+      }
+    },
+    {
+      "id": "chunjing-desktop",
+      "name": "纯净桌面助手",
+      "category": "实用工具",
+      "version": "v0.6.1",
+      "size": "27.6 MB",
+      "updated": "2026-12-24",
+      "android": "Android 9+",
+      "compat": [
+        "手机",
+        "电视"
+      ],
+      "tags": [
+        "去广告",
+        "换桌面",
+        "应用管理"
+      ],
+      "desc": "用手机连接电视，帮电视去广告、更换桌面以及管理电视应用等。",
+      "links": {
+        "mobile": "https://yun.139.com/shareweb/#/w/i/2zwSkus2dBAau",
+        "quark": ""
+      }
+    },
+    {
       "id": "keep",
       "name": "Keep健身",
       "category": "运动健身",
