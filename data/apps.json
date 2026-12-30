@@ -43,9 +43,9 @@
       "id": "yingshicang",
       "name": "影视仓",
       "category": "影视应用",
-      "version": "v6.2.14",
+      "version": "v6.2.19",
       "size": "39.7 MB",
-      "updated": "2026-12-15",
+      "updated": "2026-12-30",
       "android": "Android 5.0+",
       "compat": [
         "电视",
@@ -280,9 +280,9 @@
       "id": "chunjing-desktop",
       "name": "手机纯净桌面助手",
       "category": "手机实用工具",
-      "version": "v0.6.1",
+      "version": "v0.13",
       "size": "27.6 MB",
-      "updated": "2026-12-24",
+      "updated": "2026-12-30",
       "android": "Android 9+",
       "compat": [
         "手机",
